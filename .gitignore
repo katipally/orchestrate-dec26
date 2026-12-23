@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+code/runs/
+code/cache/
+agent-trace/
+dataset/
+output*.csv
+samples.csv
+log.txt
+*.zip
